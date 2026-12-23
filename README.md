@@ -43,7 +43,7 @@ savee-url-inspector/
 ├── public/
 │   ├── index.html              # Cyberpunk Single Page Application
 │   ├── css/
-│   │   └── styles.css          # Design system, grid, glow & scanline styles
+│   │   └── styles.css          # Design system,grid,glow & scanline styles
 │   └── js/
 │       ├── app.js              # Application entry point & event bindings
 │       ├── scanner.js          # Scanner UI, terminal stream, DNS IP tracker & score gauge controller
