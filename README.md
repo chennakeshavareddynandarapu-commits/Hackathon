@@ -46,7 +46,7 @@ savee-url-inspector/
 │   │   └── styles.css          # Design system,grid,glow & scanline styles
 │   └── js/
 │       ├── app.js              # Application entry point & event bindings
-│       ├── scanner.js          # Scanner UI, terminal stream, DNS IP tracker & score gauge controller
+│       ├── scanner.js          # Scanner UI,terminal stream,DNS IP tracker & score gauge controller
 │       ├── voice.js            # Cognitive Vocal Unit (TTS & Voice recognition)
 │       └── ledger.js           # LocalStorage inspection history manager
 ├── src/
@@ -55,17 +55,17 @@ savee-url-inspector/
 │   │   └── validation.js       # URL normalizer & component parser
 │   ├── scanner/
 │   │   ├── dnsAnalyzer.js      # Asynchronous DNS record analyzer
-│   │   ├── ipTracker.js        # DNS IP tracking, reverse DNS, GeoIP & latency engine
+│   │   ├── ipTracker.js        # DNS IP tracking,reverse DNS,GeoIP & latency engine
 │   │   ├── tlsAnalyzer.js      # TLS certificate & HTTPS inspector
 │   │   ├── redirectAnalyzer.js # Safe redirect chain tracker
 │   │   ├── headerAnalyzer.js   # HTTP security header & cookie inspector
-│   │   └── phishingAnalyzer.js # Phishing, homoglyph, brand & obfuscation engine
+│   │   └── phishingAnalyzer.js # Phishing,homoglyph,brand & obfuscation engine
 │   ├── intelligence/
 │   │   ├── brandDatabase.js    # Global brand database & impersonation rules
 │   │   ├── tldDatabase.js      # TLD risk classification database
 │   │   └── threatIntelManager.js # Multi-provider threat intelligence orchestrator
 │   └── scoring/
-│       └── riskEngine.js       # Correlation engine (Score, Verdict, Confidence)
+│       └── riskEngine.js       # Correlation engine (Score,Verdict,Confidence)
 ├── server.js                   # Express Web Server & API gateway
 ├── package.json                # Project dependencies & scripts
 ├── .env.example                # Environment variables template
